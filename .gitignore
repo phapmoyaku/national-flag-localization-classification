@@ -1,0 +1,7 @@
+.venv/
+__pycache__/
+*.py[cod]
+checkpoints/*.pth
+checkpoints/*.joblib
+data/images/*
+!data/images/.gitkeep
