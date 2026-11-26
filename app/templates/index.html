@@ -1,0 +1,35 @@
+<!doctype html>
+<html lang="vi">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Nhận diện quốc kỳ · CS231</title>
+  <link rel="stylesheet" href="{{ url_for('static', filename='demo.css') }}">
+</head>
+<body>
+  <header class="masthead">
+    <div class="shell brand">
+      <span class="brand-icon" aria-hidden="true">⚑</span>
+      <div><h1>Nhận diện quốc kỳ</h1><p>Định vị lá cờ và phân loại quốc gia trong ảnh</p></div>
+    </div>
+  </header>
+  <main class="shell dashboard" id="dashboard">
+    <div class="column">{% include "_image_uploader.html" %}</div>
+    <div class="column">
+      {% include "_prediction_settings.html" %}
+      <section class="card result-card" aria-labelledby="results-heading">
+        <h2 id="results-heading"><span class="icon green" aria-hidden="true">✓</span>Kết quả nhận diện</h2>
+        <div id="results" aria-live="polite">{% include "_prediction_results.html" %}</div>
+        <template id="empty-template">{% include "_empty_result.html" %}</template>
+      </section>
+    </div>
+  </main>
+  <footer><div class="shell footer-inner"><span>CS231 · Nhập môn thị giác máy tính</span><span>Định vị và phân loại quốc kỳ</span></div></footer>
+  {% if request.method == 'GET' %}
+  <script id="app-config" type="application/json">{{ config|tojson }}</script>
+  <script src="{{ url_for('static', filename='ui/vendor/react.production.min.js') }}"></script>
+  <script src="{{ url_for('static', filename='ui/vendor/react-dom.production.min.js') }}"></script>
+  <script type="module" src="{{ url_for('static', filename='ui/App.js') }}"></script>
+  {% endif %}
+</body>
+</html>

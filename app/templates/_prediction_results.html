@@ -1,0 +1,22 @@
+{% if error %}<p class="notice" role="alert">{{ error }}</p>{% endif %}
+{% for message in missing %}<p class="notice" role="alert">{{ message }}</p>{% endfor %}
+{% for item in results %}
+  {% set result = item.result %}
+  {% set info = catalog.get(result.country, {}) %}
+  <article class="prediction">
+    <div class="result-head">
+      <div><small>{{ methods[item.method] }}</small><h3>{{ info.get('name_vi', result.country) }}</h3></div>
+      <span class="confidence">{% if result.score_type == 'softmax' %}Softmax {{ '%.2f'|format(result.score * 100) }}%{% else %}Điểm SVM {{ '%+.3f'|format(result.score) }}{% endif %}</span>
+    </div>
+    <figure><img src="data:image/jpeg;base64,{{ item.preview }}" alt="Vị trí quốc kỳ được đánh dấu bằng khung màu cam">
+      <figcaption>{{ filename }} · {{ size[0] }} × {{ size[1] }} px<br>Khung (xmin, ymin, xmax, ymax) · {{ result.box|join(', ') }} px</figcaption>
+    </figure>
+    <div class="ranking">{% include "_class_scores.html" %}</div>
+    <aside class="flag-info">
+      <h4>Ý nghĩa quốc kỳ {{ info.get('name_vi', result.country) }}</h4>
+      <p>{{ info.get('meaning') or 'Chưa có thông tin về ý nghĩa của quốc kỳ này.' }}</p>
+      {% if info.get('source') %}<a href="{{ info.source }}" rel="noreferrer">Nguồn thông tin quốc kỳ ↗</a>{% endif %}
+    </aside>
+  </article>
+{% endfor %}
+{% if not (error or results or missing) %}{% include "_empty_result.html" %}{% endif %}

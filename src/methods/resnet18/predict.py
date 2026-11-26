@@ -1,1 +1,5 @@
-"""Nạp checkpoint và dự đoán một lá cờ với ResNet-18. Chờ triển khai."""
+from src.common.cnn import load_cnn
+
+
+def load_predictor(path, device="cpu"):
+    return load_cnn(path, "resnet18", device)

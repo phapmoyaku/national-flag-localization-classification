@@ -1,0 +1,43 @@
+<form id="upload-form" action="{{ url_for('index') }}" method="post" enctype="multipart/form-data">
+  <div id="drop-zone" class="drop-zone">
+    <div id="intro">
+      <div class="flag-stack" aria-hidden="true">
+        {% for key in ['laos', 'thailand', 'vietnam'] %}
+        <img alt="" src="{{ url_for('static', filename='samples/' ~ key ~ '.png') }}">
+        {% endfor %}
+      </div>
+      <h2>Kéo thả ảnh quốc kỳ vào đây</h2>
+      <p>Chọn ảnh có một lá cờ để nhận diện</p>
+    </div>
+    <div class="media-stage" id="preview-stage" hidden>
+      <img id="preview" alt="Ảnh quốc kỳ đã chọn">
+      <span id="file-caption"></span>
+    </div>
+    <div class="media-stage" id="camera-stage" hidden>
+      <video id="camera" muted autoplay playsinline></video>
+    </div>
+    <div class="actions">
+      <label class="button primary file-picker"><span aria-hidden="true">↑</span> <span id="pick-label">Chọn ảnh</span>
+        <input id="image" name="image" type="file" accept="image/jpeg,image/png,image/webp" required>
+      </label>
+      <button type="button" class="button secondary" id="open-camera" hidden>Camera</button>
+      <button type="button" class="button secondary" id="capture" hidden>Chụp ảnh</button>
+      <button type="button" class="button secondary" id="close-camera" hidden>Đóng camera</button>
+      <button type="button" class="button secondary" id="clear" hidden>Xóa ảnh</button>
+    </div>
+    <small>JPG, PNG hoặc WebP · Tối đa 12 MB</small>
+    <p class="notice" role="alert" id="upload-error" hidden></p>
+    <button class="button primary predict" type="submit" id="predict">Nhận diện ảnh</button>
+  </div>
+</form>
+<section class="card samples" id="samples" hidden>
+  <h2><span class="icon" aria-hidden="true">▦</span>Thử với ảnh mẫu</h2>
+  <p class="subtle">Chọn một lá cờ chính diện để xem trước và chạy mô hình.</p>
+  <div class="sample-grid">
+    {% for key, name in [('vietnam', 'Việt Nam'), ('laos', 'Lào'), ('indonesia', 'Indonesia'), ('thailand', 'Thái Lan')] %}
+    <button class="sample" type="button" data-sample="{{ key }}" aria-pressed="false">
+      <img src="{{ url_for('static', filename='samples/' ~ key ~ '.png') }}" alt=""><span>{{ name }}</span>
+    </button>
+    {% endfor %}
+  </div>
+</section>

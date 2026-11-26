@@ -1,0 +1,17 @@
+<section class="card settings">
+  <h2><span class="icon" aria-hidden="true">⚙</span>Cách hiển thị</h2>
+  <fieldset id="views" hidden>
+    <legend class="sr-only">Số lớp hiển thị</legend>
+    {% for key, title, hint in [('top1', 'Phân loại trực tiếp', 'Hiển thị quốc gia có điểm cao nhất'), ('top3', 'Top 3 quốc gia', 'So sánh ba lớp có điểm cao nhất'), ('all', 'Tất cả các lớp', 'Xem toàn bộ bảng xếp hạng của mô hình')] %}
+    <label class="option"><input type="radio" name="view" value="{{ key }}" {% if key == 'top3' %}checked{% endif %}>
+      <span><strong>{{ title }}</strong><small>{{ hint }}</small></span>
+    </label>
+    {% endfor %}
+  </fieldset>
+  <div class="model-picker"><label for="method">Phương pháp nhận diện</label>
+    <select id="method" name="method" form="upload-form">
+      {% for key, name in methods.items() %}<option value="{{ key }}" {% if selected == key %}selected{% endif %}>{{ name }}</option>{% endfor %}
+      <option value="all" {% if selected == 'all' %}selected{% endif %}>So sánh cả ba mô hình</option>
+    </select>
+  </div>
+</section>

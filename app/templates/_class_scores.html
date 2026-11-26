@@ -1,0 +1,19 @@
+{% set is_cnn = result.score_type == 'softmax' %}
+<h3>Điểm dự đoán theo lớp</h3>
+<p class="score-note">
+  {% if is_cnn %}Tỷ lệ softmax trên {{ result.class_scores|length }} lớp của mô hình.
+  {% else %}Mỗi giá trị bằng điểm của quốc gia trừ điểm nền tại khung màu cam. Điểm âm nghĩa là nền có điểm cao hơn lớp đó.{% endif %}
+</p>
+<ol class="class-scores">
+  {% for country, score in result.class_scores|dictsort(reverse=true, by='value') %}
+  <li{% if country == result.country %} class="winner"{% endif %}>
+    <div class="score-line">
+      <span>{{ catalog.get(country, {}).get('name_vi', country) }}
+        {% if country == result.country %}<small>Lớp dự đoán</small>{% endif %}
+      </span>
+      <b>{{ ('%.2f%%'|format(score * 100)) if is_cnn else ('%+.3f'|format(score)) }}</b>
+    </div>
+    {% if is_cnn %}<progress aria-hidden="true" max="1" value="{{ score }}"></progress>{% endif %}
+  </li>
+  {% endfor %}
+</ol>

@@ -1,7 +1,11 @@
 .venv/
+app/frontend/node_modules/
+instance/flags.sqlite3*
 __pycache__/
 *.py[cod]
 checkpoints/*.pth
 checkpoints/*.joblib
+checkpoints/*.tmp
+.ipynb_checkpoints/
 data/images/*
 !data/images/.gitkeep

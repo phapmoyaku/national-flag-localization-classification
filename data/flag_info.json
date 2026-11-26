@@ -1,1 +1,57 @@
-{}
+{
+  "brunei": {
+    "name_vi": "Brunei",
+    "meaning": "Nền vàng biểu trưng cho vương quyền. Trên quốc huy đỏ ở giữa cờ, hình trăng lưỡi liềm gắn với Hồi giáo.",
+    "source": "https://www.thefactbook.org/fields/flag"
+  },
+  "cambodia": {
+    "name_vi": "Campuchia",
+    "meaning": "Hai dải xanh tượng trưng cho hoàng gia, dải đỏ ở giữa tượng trưng cho đất nước. Hình đền Angkor Wat màu trắng đại diện cho tôn giáo.",
+    "source": "https://www.cambodiaembassyuk.org/information-for-visitors/"
+  },
+  "indonesia": {
+    "name_vi": "Indonesia",
+    "meaning": "Nửa trên màu đỏ tượng trưng cho lòng dũng cảm. Nửa dưới màu trắng tượng trưng cho sự trong sáng.",
+    "source": "https://start.csail.mit.edu/mirror/cia.gov/library/publications/the-world-factbook/fields/2081.html"
+  },
+  "laos": {
+    "name_vi": "Lào",
+    "meaning": "Đĩa trắng giữa dải xanh gợi hình trăng tròn trên sông Mekong.",
+    "source": "https://start.csail.mit.edu/mirror/cia.gov/library/publications/the-world-factbook/fields/2081.html"
+  },
+  "malaysia": {
+    "name_vi": "Malaysia",
+    "meaning": "Mười bốn sọc đỏ trắng biểu thị 13 bang và chính quyền liên bang. Trăng lưỡi liềm là biểu tượng Hồi giáo.",
+    "source": "https://start.csail.mit.edu/mirror/cia.gov/library/publications/the-world-factbook/fields/2081.html"
+  },
+  "myanmar": {
+    "name_vi": "Myanmar",
+    "meaning": "Ngôi sao trắng năm cánh phủ lên ba dải ngang vàng, xanh lá và đỏ. Ba màu này gợi lại lá cờ từng được sử dụng trong cuộc đấu tranh giành độc lập của Myanmar.",
+    "source": "https://myanmar.gov.mm/about-myanmar"
+  },
+  "philippines": {
+    "name_vi": "Philippines",
+    "meaning": "Ba ngôi sao đại diện cho Luzon, Visayas và Mindanao. Tám tia mặt trời gợi nhớ tám tỉnh đi đầu trong cuộc đấu tranh giành độc lập.",
+    "source": "https://scouts.gov.ph/wp-content/uploads/2024/04/RESPECTING-OUR-FLAG.pdf"
+  },
+  "singapore": {
+    "name_vi": "Singapore",
+    "meaning": "Trăng lưỡi liềm tượng trưng cho một quốc gia trẻ đang phát triển. Năm ngôi sao biểu thị dân chủ, hòa bình, tiến bộ, công lý và bình đẳng.",
+    "source": "https://www.totaldefence.gov.sg/about/total-defence-logo-and-icons/"
+  },
+  "thailand": {
+    "name_vi": "Thái Lan",
+    "meaning": "Dải xanh dương ở giữa có chiều rộng gấp đôi mỗi dải bên cạnh và tượng trưng cho hoàng gia. Màu đỏ gắn với quốc gia, màu trắng với tôn giáo.",
+    "source": "https://start.csail.mit.edu/mirror/cia.gov/library/publications/the-world-factbook/fields/2081.html"
+  },
+  "timor_leste": {
+    "name_vi": "Timor-Leste",
+    "meaning": "Ngôi sao trên tam giác đen có màu trắng, màu biểu trưng cho hòa bình.",
+    "source": "https://timor-leste.gov.tl/?lang=en&p=34.html"
+  },
+  "vietnam": {
+    "name_vi": "Việt Nam",
+    "meaning": "Ngôi sao vàng năm cánh nổi bật giữa nền đỏ. Lá cờ gắn với lòng yêu nước và khát vọng độc lập, tự do.",
+    "source": "https://www.qdnd.vn/van-hoa/van-hoc-nghe-thuat/co-to-quoc-843325"
+  }
+}
