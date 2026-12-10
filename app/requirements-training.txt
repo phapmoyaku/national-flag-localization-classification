@@ -1,0 +1,4 @@
+# Versions used to execute the v2 notebook locally.
+-r requirements-tested.txt
+matplotlib==3.11.0
+threadpoolctl==3.8.0

@@ -1,0 +1,19 @@
+{
+  "selection": {
+    "rank": "foreground",
+    "coarse_weight": 0.5,
+    "images": 200,
+    "mean_iou": 0.6970672606676817,
+    "recall_iou50": 0.81,
+    "recall_iou75": 0.5,
+    "end_to_end_accuracy": 0.725,
+    "proposal_recall_iou50": 0.99,
+    "regression_passed": true,
+    "regression_correct": 20,
+    "regression_total": 20
+  },
+  "localizer_sha256": "4678bd63379146b0e04ae8576f191217ae1b4c9dc130b26bc3e474241ca0b664",
+  "runtime_v3_sha256": "2efca8a59103e86e8f37b8a3a68fa35dd70243fbf444104f28f963d4fd5f51f7",
+  "country_sha256": "1ac18a760d577c1531388e7b79596d5457d3b512d6a4dc177b708b19194dde1b",
+  "dataset_sha256": "02f0aa1c4e1a9a491b671e938aa1888ac0b38c63ef61c25b76bf2d17bccc0b86"
+}

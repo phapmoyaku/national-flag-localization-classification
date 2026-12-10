@@ -1,0 +1,191 @@
+{
+  "candidates": [
+    {
+      "name": "country_C0.05_gain-0.25_limit0.0",
+      "trained_model": "country_C0.05.joblib",
+      "min_gain": -0.25,
+      "max_base_margin": 0.0,
+      "scene_accuracy": 0.72,
+      "crop_accuracy": 0.92,
+      "regression_correct": 42,
+      "regression_total": 42,
+      "regression_failures": []
+    },
+    {
+      "name": "country_C0.05_gain-0.25_limit0.25",
+      "trained_model": "country_C0.05.joblib",
+      "min_gain": -0.25,
+      "max_base_margin": 0.25,
+      "scene_accuracy": 0.725,
+      "crop_accuracy": 0.92,
+      "regression_correct": 42,
+      "regression_total": 42,
+      "regression_failures": []
+    },
+    {
+      "name": "country_C0.05_gain0.0_limit0.0",
+      "trained_model": "country_C0.05.joblib",
+      "min_gain": 0.0,
+      "max_base_margin": 0.0,
+      "scene_accuracy": 0.725,
+      "crop_accuracy": 0.925,
+      "regression_correct": 42,
+      "regression_total": 42,
+      "regression_failures": []
+    },
+    {
+      "name": "country_C0.05_gain0.0_limit0.25",
+      "trained_model": "country_C0.05.joblib",
+      "min_gain": 0.0,
+      "max_base_margin": 0.25,
+      "scene_accuracy": 0.73,
+      "crop_accuracy": 0.925,
+      "regression_correct": 42,
+      "regression_total": 42,
+      "regression_failures": []
+    },
+    {
+      "name": "country_C0.05_gain0.1_limit0.0",
+      "trained_model": "country_C0.05.joblib",
+      "min_gain": 0.1,
+      "max_base_margin": 0.0,
+      "scene_accuracy": 0.725,
+      "crop_accuracy": 0.915,
+      "regression_correct": 42,
+      "regression_total": 42,
+      "regression_failures": []
+    },
+    {
+      "name": "country_C0.05_gain0.1_limit0.25",
+      "trained_model": "country_C0.05.joblib",
+      "min_gain": 0.1,
+      "max_base_margin": 0.25,
+      "scene_accuracy": 0.73,
+      "crop_accuracy": 0.915,
+      "regression_correct": 42,
+      "regression_total": 42,
+      "regression_failures": []
+    },
+    {
+      "name": "country_C0.05_gain0.2_limit0.0",
+      "trained_model": "country_C0.05.joblib",
+      "min_gain": 0.2,
+      "max_base_margin": 0.0,
+      "scene_accuracy": 0.73,
+      "crop_accuracy": 0.915,
+      "regression_correct": 42,
+      "regression_total": 42,
+      "regression_failures": []
+    },
+    {
+      "name": "country_C0.05_gain0.2_limit0.25",
+      "trained_model": "country_C0.05.joblib",
+      "min_gain": 0.2,
+      "max_base_margin": 0.25,
+      "scene_accuracy": 0.735,
+      "crop_accuracy": 0.915,
+      "regression_correct": 42,
+      "regression_total": 42,
+      "regression_failures": []
+    },
+    {
+      "name": "country_C0.1_gain-0.25_limit0.0",
+      "trained_model": "country_C0.1.joblib",
+      "min_gain": -0.25,
+      "max_base_margin": 0.0,
+      "scene_accuracy": 0.72,
+      "crop_accuracy": 0.91,
+      "regression_correct": 42,
+      "regression_total": 42,
+      "regression_failures": []
+    },
+    {
+      "name": "country_C0.1_gain-0.25_limit0.25",
+      "trained_model": "country_C0.1.joblib",
+      "min_gain": -0.25,
+      "max_base_margin": 0.25,
+      "scene_accuracy": 0.725,
+      "crop_accuracy": 0.91,
+      "regression_correct": 42,
+      "regression_total": 42,
+      "regression_failures": []
+    },
+    {
+      "name": "country_C0.1_gain0.0_limit0.0",
+      "trained_model": "country_C0.1.joblib",
+      "min_gain": 0.0,
+      "max_base_margin": 0.0,
+      "scene_accuracy": 0.725,
+      "crop_accuracy": 0.915,
+      "regression_correct": 42,
+      "regression_total": 42,
+      "regression_failures": []
+    },
+    {
+      "name": "country_C0.1_gain0.0_limit0.25",
+      "trained_model": "country_C0.1.joblib",
+      "min_gain": 0.0,
+      "max_base_margin": 0.25,
+      "scene_accuracy": 0.73,
+      "crop_accuracy": 0.915,
+      "regression_correct": 42,
+      "regression_total": 42,
+      "regression_failures": []
+    },
+    {
+      "name": "country_C0.1_gain0.1_limit0.0",
+      "trained_model": "country_C0.1.joblib",
+      "min_gain": 0.1,
+      "max_base_margin": 0.0,
+      "scene_accuracy": 0.725,
+      "crop_accuracy": 0.91,
+      "regression_correct": 42,
+      "regression_total": 42,
+      "regression_failures": []
+    },
+    {
+      "name": "country_C0.1_gain0.1_limit0.25",
+      "trained_model": "country_C0.1.joblib",
+      "min_gain": 0.1,
+      "max_base_margin": 0.25,
+      "scene_accuracy": 0.73,
+      "crop_accuracy": 0.91,
+      "regression_correct": 42,
+      "regression_total": 42,
+      "regression_failures": []
+    },
+    {
+      "name": "country_C0.1_gain0.2_limit0.0",
+      "trained_model": "country_C0.1.joblib",
+      "min_gain": 0.2,
+      "max_base_margin": 0.0,
+      "scene_accuracy": 0.73,
+      "crop_accuracy": 0.915,
+      "regression_correct": 42,
+      "regression_total": 42,
+      "regression_failures": []
+    },
+    {
+      "name": "country_C0.1_gain0.2_limit0.25",
+      "trained_model": "country_C0.1.joblib",
+      "min_gain": 0.2,
+      "max_base_margin": 0.25,
+      "scene_accuracy": 0.735,
+      "crop_accuracy": 0.915,
+      "regression_correct": 42,
+      "regression_total": 42,
+      "regression_failures": []
+    }
+  ],
+  "selected": {
+    "name": "country_C0.05_gain0.2_limit0.25",
+    "trained_model": "country_C0.05.joblib",
+    "min_gain": 0.2,
+    "max_base_margin": 0.25,
+    "scene_accuracy": 0.735,
+    "crop_accuracy": 0.915,
+    "regression_correct": 42,
+    "regression_total": 42,
+    "regression_failures": []
+  }
+}

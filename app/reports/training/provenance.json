@@ -1,0 +1,11 @@
+{
+  "train_annotations": 1612,
+  "original_train_samples": 4836,
+  "added_train_samples": 4836,
+  "total_samples": 9672,
+  "user_images_used_for_fitting": false,
+  "validation_used_for_fitting": false,
+  "test_used_for_fitting": false,
+  "dataset_sha256": "02f0aa1c4e1a9a491b671e938aa1888ac0b38c63ef61c25b76bf2d17bccc0b86",
+  "seed": 582
+}

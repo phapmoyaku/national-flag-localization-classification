@@ -1,0 +1,56 @@
+{
+  "status": "verified_release_with_documented_model_errors",
+  "selection": {
+    "name": "rbf_C1.0_gammascale_hard1",
+    "min_margin": 0.0,
+    "rank": "foreground",
+    "coarse_weight": 0.5,
+    "complete_boundary": true,
+    "completion_tolerance": 0.4,
+    "images": 200,
+    "mean_iou": 0.6865441350638867,
+    "recall_iou50": 0.795,
+    "recall_iou75": 0.475,
+    "end_to_end_accuracy": 0.71,
+    "proposal_recall_iou50": 0.99,
+    "regression_gate_passed": true,
+    "regression_images": 10,
+    "regression_min_iou": 0.520176887512207
+  },
+  "test": {
+    "images": 201,
+    "mean_iou": 0.7366213308536073,
+    "recall_iou50": 0.8557213930348259,
+    "recall_iou75": 0.5671641791044776,
+    "end_to_end_accuracy": 0.736318407960199,
+    "proposal_recall_iou50": 0.9950248756218906
+  },
+  "crop_test_accuracy": 0.900990099009901,
+  "model_files": {
+    "hog_hsv_svm_v2.joblib": "1ac18a760d577c1531388e7b79596d5457d3b512d6a4dc177b708b19194dde1b",
+    "flag_localizer_v2.joblib": "5cfbda15110a7b753f1201a999920bee5d58b4a6dfa235c1714384a7a03eb5c3"
+  },
+  "runtime_sha256": "613e5e10e5450a6d0e944258e7cd7cc4903987298202cc1b9bb64992963e41d2",
+  "legacy_weights_preserved": true,
+  "original_dataset_modified": false,
+  "software_tests": {
+    "passed": 21,
+    "failed": 0
+  },
+  "http_smoke": {
+    "config": "passed",
+    "cropped_thailand": "passed",
+    "clear": "passed",
+    "scene_inference": "passed",
+    "switch_to_resnet": "passed"
+  },
+  "independent_test_correct_boxes": 172,
+  "independent_test_correct_box_and_country": 148,
+  "independent_test_images": 201,
+  "independent_test_remaining_failures": 53,
+  "independent_test_crop_correct": 182,
+  "independent_test_crop_samples": 202,
+  "notebook_sha256": "0a994d35ec0b3b4d0c459348f6b426712bbe337d21fff7c53c43c07bad1d0d00",
+  "notebook_code_cells_executed": 12,
+  "test_used_for_model_selection": false
+}
