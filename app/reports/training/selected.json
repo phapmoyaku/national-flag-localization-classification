@@ -1,0 +1,14 @@
+{
+  "directory": "reports\\training",
+  "selected": {
+    "name": "country_C0.05_gain0.2_limit0.25",
+    "trained_model": "country_C0.05.joblib",
+    "min_gain": 0.2,
+    "max_base_margin": 0.25,
+    "scene_accuracy": 0.735,
+    "crop_accuracy": 0.915,
+    "regression_correct": 42,
+    "regression_total": 42,
+    "regression_failures": []
+  }
+}

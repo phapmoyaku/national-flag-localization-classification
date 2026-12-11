@@ -1,0 +1,17 @@
+{
+  "selected": {
+    "name": "country_C0.05_gain0.2_limit0.25",
+    "trained_model": "country_C0.05.joblib",
+    "min_gain": 0.2,
+    "max_base_margin": 0.25,
+    "scene_accuracy": 0.735,
+    "crop_accuracy": 0.915,
+    "regression_correct": 42,
+    "regression_total": 42,
+    "regression_failures": []
+  },
+  "classifier_sha256": "6abc469cb441b2baf92b8ec8b23bb358b3ec8300da1e4d074f9b188b16f7c15b",
+  "localizer_sha256": "ea6e9fd44c8bc3d12d9368c43f65c920131bf15277469684b30bc4e0062f7cce",
+  "feature_sha256": "d595488b7cf7e1cebe80d5b94bb96077b439f77ff8bf66ce8fdd13d9bf455f49",
+  "dataset_sha256": "02f0aa1c4e1a9a491b671e938aa1888ac0b38c63ef61c25b76bf2d17bccc0b86"
+}

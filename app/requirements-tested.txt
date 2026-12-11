@@ -1,0 +1,12 @@
+# Direct dependencies used for local verification on Python 3.14.6.
+# Saved sklearn models originated on 1.6.1; run verification after environment changes.
+gradio==6.33.0
+torch==2.13.0
+torchvision==0.28.0
+opencv-python==5.0.0.93
+numpy==2.5.1
+Pillow==12.3.0
+scikit-image==0.26.0
+scikit-learn==1.9.1
+joblib==1.6.0
+scipy==1.18.1
