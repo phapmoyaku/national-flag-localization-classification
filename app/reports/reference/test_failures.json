@@ -1,0 +1,1458 @@
+[
+  {
+    "file": "test/KH_M_035_jpg.rf.77939e530a769f71a4278c767699477e.jpg",
+    "bbox": [
+      105,
+      82,
+      302,
+      284
+    ],
+    "detected": true,
+    "country": "Laos",
+    "iou": 0.5992246866226196,
+    "end_to_end": false,
+    "margin": 0.04764548062193674,
+    "quality": 0.46806420943874144,
+    "proposal_oracle_iou": 0.9202284216880798,
+    "boundary_completed": true,
+    "expected_countries": [
+      "Cambodia"
+    ],
+    "gt_boxes": [
+      [
+        116,
+        26,
+        292,
+        339
+      ]
+    ]
+  },
+  {
+    "file": "test/MY_S_008_jpg.rf.1fce46e879ee80d9b38c58b7921ab021.jpg",
+    "bbox": [
+      159,
+      0,
+      286,
+      118
+    ],
+    "detected": true,
+    "country": "Singapore",
+    "iou": 0.456025630235672,
+    "end_to_end": false,
+    "margin": 0.2846390531562361,
+    "quality": 0.24180020557567616,
+    "proposal_oracle_iou": 0.835117757320404,
+    "boundary_completed": true,
+    "expected_countries": [
+      "Malaysia"
+    ],
+    "gt_boxes": [
+      [
+        168,
+        5,
+        270,
+        72
+      ]
+    ]
+  },
+  {
+    "file": "test/PH_M_051_jpg.rf.e41c1007b8efac960eac3168a6c3bc12.jpg",
+    "bbox": [
+      180,
+      135,
+      235,
+      258
+    ],
+    "detected": true,
+    "country": "Singapore",
+    "iou": 0.3818369507789612,
+    "end_to_end": false,
+    "margin": 1.2557570331858172,
+    "quality": 0.3347249536845705,
+    "proposal_oracle_iou": 0.5075445771217346,
+    "boundary_completed": false,
+    "expected_countries": [
+      "Philippines"
+    ],
+    "gt_boxes": [
+      [
+        185,
+        142,
+        305,
+        253
+      ]
+    ]
+  },
+  {
+    "file": "test/ID_L_016_jpg.rf.e168304a4ed17db7dd4e8844d75353e8.jpg",
+    "bbox": [
+      26,
+      0,
+      512,
+      444
+    ],
+    "detected": true,
+    "country": "Singapore",
+    "iou": 0.6612188220024109,
+    "end_to_end": false,
+    "margin": 1.430049962023929,
+    "quality": 0.5045697145992603,
+    "proposal_oracle_iou": 0.8091284036636353,
+    "boundary_completed": false,
+    "expected_countries": [
+      "Indonesia"
+    ],
+    "gt_boxes": [
+      [
+        0,
+        2,
+        387,
+        417
+      ]
+    ]
+  },
+  {
+    "file": "test/LA_L_009_jpg.rf.1db8bd2a4266f3b5fb8fd59acac750d5.jpg",
+    "bbox": [
+      178,
+      53,
+      386,
+      173
+    ],
+    "detected": true,
+    "country": "Indonesia",
+    "iou": 0.11518865823745728,
+    "end_to_end": false,
+    "margin": 0.5793441549657071,
+    "quality": 0.5858109495543283,
+    "proposal_oracle_iou": 0.82659912109375,
+    "boundary_completed": true,
+    "expected_countries": [
+      "Laos"
+    ],
+    "gt_boxes": [
+      [
+        43,
+        25,
+        510,
+        489
+      ]
+    ]
+  },
+  {
+    "file": "test/TH_L_030_jpg.rf.03426f5609b7a34ae61c2f448372ce36.jpg",
+    "bbox": [
+      327,
+      0,
+      383,
+      512
+    ],
+    "detected": true,
+    "country": "Vietnam",
+    "iou": 0.1921907365322113,
+    "end_to_end": false,
+    "margin": 0.48305010670750487,
+    "quality": 0.37314876503140554,
+    "proposal_oracle_iou": 0.8484210968017578,
+    "boundary_completed": false,
+    "expected_countries": [
+      "Thailand"
+    ],
+    "gt_boxes": [
+      [
+        125,
+        4,
+        377,
+        497
+      ]
+    ]
+  },
+  {
+    "file": "test/SG_M_035_jpg.rf.28c149fb3ab7f88530383674835327c1.jpg",
+    "bbox": [
+      0,
+      108,
+      277,
+      432
+    ],
+    "detected": true,
+    "country": "Singapore",
+    "iou": 0.4903717339038849,
+    "end_to_end": false,
+    "margin": 1.2830952099362696,
+    "quality": 0.48933675769245655,
+    "proposal_oracle_iou": 0.869668185710907,
+    "boundary_completed": true,
+    "expected_countries": [
+      "Singapore"
+    ],
+    "gt_boxes": [
+      [
+        17,
+        103,
+        500,
+        408
+      ]
+    ]
+  },
+  {
+    "file": "test/KH_M_010_jpg.rf.bb421c271bd6be1c799a02bb5a403e31.jpg",
+    "bbox": [
+      156,
+      0,
+      512,
+      512
+    ],
+    "detected": true,
+    "country": "Thailand",
+    "iou": 0.47889965772628784,
+    "end_to_end": false,
+    "margin": 0.714272860364322,
+    "quality": 0.5185184737827604,
+    "proposal_oracle_iou": 0.8717001080513,
+    "boundary_completed": true,
+    "expected_countries": [
+      "Cambodia"
+    ],
+    "gt_boxes": [
+      [
+        172,
+        0,
+        387,
+        406
+      ]
+    ]
+  },
+  {
+    "file": "test/ID_M_009_jpg.rf.537fa3853fbef6e4acd04d5501cdad8e.jpg",
+    "bbox": [
+      211,
+      0,
+      269,
+      114
+    ],
+    "detected": true,
+    "country": "Philippines",
+    "iou": 0.0681915357708931,
+    "end_to_end": false,
+    "margin": 1.0525805302393998,
+    "quality": 0.7310632165887396,
+    "proposal_oracle_iou": 0.8237125873565674,
+    "boundary_completed": false,
+    "expected_countries": [
+      "Indonesia"
+    ],
+    "gt_boxes": [
+      [
+        80,
+        26,
+        270,
+        412
+      ]
+    ]
+  },
+  {
+    "file": "test/TL_M_001_jpg.rf.1bbb9be06e71aebc594effffec7644b2.jpg",
+    "bbox": [
+      367,
+      62,
+      507,
+      287
+    ],
+    "detected": true,
+    "country": "Vietnam",
+    "iou": 0.34768804907798767,
+    "end_to_end": false,
+    "margin": 0.6459902651436058,
+    "quality": 0.6070093554407793,
+    "proposal_oracle_iou": 0.7477426528930664,
+    "boundary_completed": true,
+    "expected_countries": [
+      "Timor_Leste"
+    ],
+    "gt_boxes": [
+      [
+        239,
+        64,
+        504,
+        392
+      ]
+    ]
+  },
+  {
+    "file": "test/SG_M_031_jpg.rf.227c638d521dc156f1e7015f830256cc.jpg",
+    "bbox": [
+      108,
+      160,
+      432,
+      322
+    ],
+    "detected": true,
+    "country": "Indonesia",
+    "iou": 0.5371758937835693,
+    "end_to_end": false,
+    "margin": 1.2653370098228587,
+    "quality": 0.70773194667368,
+    "proposal_oracle_iou": 0.7011989951133728,
+    "boundary_completed": false,
+    "expected_countries": [
+      "Singapore"
+    ],
+    "gt_boxes": [
+      [
+        130,
+        205,
+        408,
+        351
+      ]
+    ]
+  },
+  {
+    "file": "test/PH_M_046_jpg.rf.1ef8fd28860af78d9399d767bef8d270.jpg",
+    "bbox": [
+      213,
+      177,
+      369,
+      279
+    ],
+    "detected": true,
+    "country": "Malaysia",
+    "iou": 0.6822451949119568,
+    "end_to_end": false,
+    "margin": 1.2971796438156926,
+    "quality": 0.6946320715687853,
+    "proposal_oracle_iou": 0.7530903220176697,
+    "boundary_completed": true,
+    "expected_countries": [
+      "Philippines"
+    ],
+    "gt_boxes": [
+      [
+        218,
+        169,
+        358,
+        260
+      ]
+    ]
+  },
+  {
+    "file": "test/TH_M_021_jpg.rf.fde6fb0da670fbf8ac35019e6f5ef0aa.jpg",
+    "bbox": [
+      50,
+      61,
+      340,
+      512
+    ],
+    "detected": true,
+    "country": "Cambodia",
+    "iou": 0.8184731006622314,
+    "end_to_end": false,
+    "margin": 0.19032182423091526,
+    "quality": 0.42477857386125945,
+    "proposal_oracle_iou": 0.8330124616622925,
+    "boundary_completed": true,
+    "expected_countries": [
+      "Thailand"
+    ],
+    "gt_boxes": [
+      [
+        36,
+        2,
+        331,
+        511
+      ]
+    ]
+  },
+  {
+    "file": "test/ID_M_020_jpg.rf.9821b09f76552e7ca1101d606f505065.jpg",
+    "bbox": [
+      0,
+      0,
+      271,
+      394
+    ],
+    "detected": true,
+    "country": "Brunei",
+    "iou": 0.0,
+    "end_to_end": false,
+    "margin": 0.09169374052728407,
+    "quality": 0.3991954537744966,
+    "proposal_oracle_iou": 0.6836442351341248,
+    "boundary_completed": true,
+    "expected_countries": [
+      "Indonesia"
+    ],
+    "gt_boxes": [
+      [
+        364,
+        2,
+        474,
+        311
+      ]
+    ]
+  },
+  {
+    "file": "test/SG_M_009_jpg.rf.4ddaa5f73377ae0769734a04f7fbabbc.jpg",
+    "bbox": [
+      305,
+      190,
+      441,
+      351
+    ],
+    "detected": true,
+    "country": "Timor_Leste",
+    "iou": 0.6323873400688171,
+    "end_to_end": false,
+    "margin": 0.6167088011861914,
+    "quality": 0.48890706824791397,
+    "proposal_oracle_iou": 0.7066870927810669,
+    "boundary_completed": true,
+    "expected_countries": [
+      "Singapore"
+    ],
+    "gt_boxes": [
+      [
+        305,
+        196,
+        447,
+        425
+      ]
+    ]
+  },
+  {
+    "file": "test/MY_S_017_jpg.rf.cd67f1eec791f27d84a295688f5c4a4d.jpg",
+    "bbox": [
+      218,
+      128,
+      257,
+      207
+    ],
+    "detected": false,
+    "country": null,
+    "iou": 0.0,
+    "end_to_end": false,
+    "margin": -0.048251233922808834,
+    "quality": 0.28145911342376856,
+    "proposal_oracle_iou": 0.5220673680305481,
+    "boundary_completed": false,
+    "expected_countries": [
+      "Malaysia"
+    ],
+    "gt_boxes": [
+      [
+        226,
+        130,
+        257,
+        179
+      ]
+    ]
+  },
+  {
+    "file": "test/BN_M_035_jpg.rf.12815037364bd3d58e1f0d76df87080d.jpg",
+    "bbox": [
+      160,
+      160,
+      241,
+      322
+    ],
+    "detected": true,
+    "country": "Brunei",
+    "iou": 0.05488127842545509,
+    "end_to_end": false,
+    "margin": 0.1800655625654367,
+    "quality": 0.3065066977507269,
+    "proposal_oracle_iou": 0.8600351810455322,
+    "boundary_completed": false,
+    "expected_countries": [
+      "Brunei"
+    ],
+    "gt_boxes": [
+      [
+        164,
+        252,
+        512,
+        512
+      ]
+    ]
+  },
+  {
+    "file": "test/ID_M_004_jpg.rf.596ada00d927416ddd7783760d6158ea.jpg",
+    "bbox": [
+      86,
+      68,
+      226,
+      340
+    ],
+    "detected": true,
+    "country": "Timor_Leste",
+    "iou": 0.770997166633606,
+    "end_to_end": false,
+    "margin": 1.4075712558305948,
+    "quality": 0.5090749666347981,
+    "proposal_oracle_iou": 0.6490066051483154,
+    "boundary_completed": true,
+    "expected_countries": [
+      "Indonesia"
+    ],
+    "gt_boxes": [
+      [
+        91,
+        75,
+        212,
+        369
+      ]
+    ]
+  },
+  {
+    "file": "test/PH_M_008_jpg.rf.17f3bec6e8b61f86aa5474b8a4aea461.jpg",
+    "bbox": [
+      175,
+      62,
+      323,
+      249
+    ],
+    "detected": true,
+    "country": "Philippines",
+    "iou": 0.2988959848880768,
+    "end_to_end": false,
+    "margin": 1.8870306294109982,
+    "quality": 1.0,
+    "proposal_oracle_iou": 0.6171004176139832,
+    "boundary_completed": true,
+    "expected_countries": [
+      "Philippines"
+    ],
+    "gt_boxes": [
+      [
+        64,
+        46,
+        315,
+        389
+      ]
+    ]
+  },
+  {
+    "file": "test/3986_png_jpg.rf.578200ad850006046cd58364d53a7864.jpg",
+    "bbox": [
+      0,
+      0,
+      512,
+      512
+    ],
+    "detected": true,
+    "country": "Thailand",
+    "iou": 0.40704345703125,
+    "end_to_end": false,
+    "margin": 0.061438262476161465,
+    "quality": 0.46487644831526187,
+    "proposal_oracle_iou": 0.8519281148910522,
+    "boundary_completed": true,
+    "expected_countries": [
+      "Thailand"
+    ],
+    "gt_boxes": [
+      [
+        138,
+        111,
+        442,
+        462
+      ]
+    ]
+  },
+  {
+    "file": "test/PH_S_003_jpg.rf.c37176c1e42bfa4ac5c96fa133907f03.jpg",
+    "bbox": [
+      236,
+      54,
+      292,
+      111
+    ],
+    "detected": true,
+    "country": "Thailand",
+    "iou": 0.3710700571537018,
+    "end_to_end": false,
+    "margin": 1.029322964488123,
+    "quality": 0.5925801516403056,
+    "proposal_oracle_iou": 0.7349621653556824,
+    "boundary_completed": false,
+    "expected_countries": [
+      "Philippines"
+    ],
+    "gt_boxes": [
+      [
+        154,
+        58,
+        293,
+        105
+      ]
+    ]
+  },
+  {
+    "file": "test/7555_png_jpg.rf.b29af2c8c67075894f853d8943288f5a.jpg",
+    "bbox": [
+      12,
+      52,
+      500,
+      158
+    ],
+    "detected": false,
+    "country": null,
+    "iou": 0.0,
+    "end_to_end": false,
+    "margin": -0.051107759730864344,
+    "quality": 0.5463214497086162,
+    "proposal_oracle_iou": 0.8490806818008423,
+    "boundary_completed": false,
+    "expected_countries": [
+      "Laos"
+    ],
+    "gt_boxes": [
+      [
+        17,
+        55,
+        498,
+        459
+      ]
+    ]
+  },
+  {
+    "file": "test/MY_M_005_jpg.rf.bde12c33f75a4aab34b5f34f713966f0.jpg",
+    "bbox": [
+      160,
+      107,
+      322,
+      269
+    ],
+    "detected": true,
+    "country": "Myanmar",
+    "iou": 0.5644859671592712,
+    "end_to_end": false,
+    "margin": 0.5697219752176462,
+    "quality": 0.3590431324658285,
+    "proposal_oracle_iou": 0.6599865555763245,
+    "boundary_completed": false,
+    "expected_countries": [
+      "Malaysia"
+    ],
+    "gt_boxes": [
+      [
+        166,
+        118,
+        407,
+        280
+      ]
+    ]
+  },
+  {
+    "file": "test/LA_L_020_jpg.rf.d328f988bde786e000f809c66a4ba8a4.jpg",
+    "bbox": [
+      93,
+      0,
+      381,
+      458
+    ],
+    "detected": true,
+    "country": "Vietnam",
+    "iou": 0.6626664400100708,
+    "end_to_end": false,
+    "margin": 0.9157637258983758,
+    "quality": 0.5987134923091448,
+    "proposal_oracle_iou": 0.7175393104553223,
+    "boundary_completed": true,
+    "expected_countries": [
+      "Laos"
+    ],
+    "gt_boxes": [
+      [
+        62,
+        63,
+        442,
+        448
+      ]
+    ]
+  },
+  {
+    "file": "test/BN_S_014_jpg.rf.f62ec0ed1ecfbaa9303428404e849195.jpg",
+    "bbox": [
+      240,
+      240,
+      321,
+      321
+    ],
+    "detected": true,
+    "country": "Timor_Leste",
+    "iou": 0.23236083984375,
+    "end_to_end": false,
+    "margin": 0.15717542200226464,
+    "quality": 0.1820771838117155,
+    "proposal_oracle_iou": 0.3294364809989929,
+    "boundary_completed": false,
+    "expected_countries": [
+      "Brunei"
+    ],
+    "gt_boxes": [
+      [
+        244,
+        37,
+        291,
+        327
+      ]
+    ]
+  },
+  {
+    "file": "test/PH_M_066_jpg.rf.fa82c714921ea71ae3427c73dea853d0.jpg",
+    "bbox": [
+      70,
+      93,
+      141,
+      187
+    ],
+    "detected": true,
+    "country": "Malaysia",
+    "iou": 0.5580126643180847,
+    "end_to_end": false,
+    "margin": 0.5980872252049145,
+    "quality": 0.6171073145736818,
+    "proposal_oracle_iou": 0.8093869686126709,
+    "boundary_completed": false,
+    "expected_countries": [
+      "Philippines"
+    ],
+    "gt_boxes": [
+      [
+        65,
+        94,
+        137,
+        152
+      ]
+    ]
+  },
+  {
+    "file": "test/TH_S_024_jpg.rf.e1b6c96ca9ff60b70698ea5f63cd7f57.jpg",
+    "bbox": [
+      257,
+      22,
+      278,
+      157
+    ],
+    "detected": false,
+    "country": null,
+    "iou": 0.0,
+    "end_to_end": false,
+    "margin": -0.05637986259638983,
+    "quality": 0.40277282299165085,
+    "proposal_oracle_iou": 0.656410276889801,
+    "boundary_completed": false,
+    "expected_countries": [
+      "Thailand"
+    ],
+    "gt_boxes": [
+      [
+        256,
+        29,
+        284,
+        170
+      ]
+    ]
+  },
+  {
+    "file": "test/PH_M_005_jpg.rf.f7e8c36b30063eae33caf222060b222b.jpg",
+    "bbox": [
+      187,
+      75,
+      301,
+      189
+    ],
+    "detected": true,
+    "country": "Philippines",
+    "iou": 0.2424352914094925,
+    "end_to_end": false,
+    "margin": 1.934874345254558,
+    "quality": 0.754732253762431,
+    "proposal_oracle_iou": 0.783452570438385,
+    "boundary_completed": false,
+    "expected_countries": [
+      "Philippines"
+    ],
+    "gt_boxes": [
+      [
+        181,
+        84,
+        487,
+        242
+      ]
+    ]
+  },
+  {
+    "file": "test/TH_S_020_jpg.rf.5871c736e0d3ee0811f4f87037eb279a.jpg",
+    "bbox": [
+      253,
+      75,
+      282,
+      170
+    ],
+    "detected": true,
+    "country": "Malaysia",
+    "iou": 0.6396462917327881,
+    "end_to_end": false,
+    "margin": 0.05610146092749768,
+    "quality": 0.36282972941737796,
+    "proposal_oracle_iou": 0.6746254563331604,
+    "boundary_completed": false,
+    "expected_countries": [
+      "Thailand"
+    ],
+    "gt_boxes": [
+      [
+        254,
+        28,
+        282,
+        168
+      ]
+    ]
+  },
+  {
+    "file": "test/12490_png_jpg.rf.697c7d1c1ea2852c8b7eeea7a078465c.jpg",
+    "bbox": [
+      93,
+      98,
+      450,
+      322
+    ],
+    "detected": true,
+    "country": "Laos",
+    "iou": 0.5426710247993469,
+    "end_to_end": false,
+    "margin": 0.7748864151419121,
+    "quality": 0.4222657635363025,
+    "proposal_oracle_iou": 0.7198602557182312,
+    "boundary_completed": true,
+    "expected_countries": [
+      "Timor_Leste"
+    ],
+    "gt_boxes": [
+      [
+        10,
+        91,
+        490,
+        398
+      ]
+    ]
+  },
+  {
+    "file": "test/SG_M_047_jpg.rf.73032251a478840ee57508e58e0df891.jpg",
+    "bbox": [
+      0,
+      0,
+      512,
+      336
+    ],
+    "detected": true,
+    "country": "Vietnam",
+    "iou": 0.6382496356964111,
+    "end_to_end": false,
+    "margin": 1.3812857183512577,
+    "quality": 0.645436949004353,
+    "proposal_oracle_iou": 0.8878707885742188,
+    "boundary_completed": false,
+    "expected_countries": [
+      "Singapore"
+    ],
+    "gt_boxes": [
+      [
+        23,
+        4,
+        498,
+        494
+      ]
+    ]
+  },
+  {
+    "file": "test/MM_M_029_jpg.rf.a6fc49cba50385ecb870a075f07cf4ef.jpg",
+    "bbox": [
+      233,
+      0,
+      331,
+      291
+    ],
+    "detected": true,
+    "country": "Brunei",
+    "iou": 0.021477770060300827,
+    "end_to_end": false,
+    "margin": 0.20488069499907557,
+    "quality": 0.49077051817658063,
+    "proposal_oracle_iou": 0.6410719156265259,
+    "boundary_completed": false,
+    "expected_countries": [
+      "Myanmar"
+    ],
+    "gt_boxes": [
+      [
+        99,
+        270,
+        388,
+        510
+      ]
+    ]
+  },
+  {
+    "file": "test/MM_M_019_jpg.rf.4940023ba94a21785467ebe6886ed8c5.jpg",
+    "bbox": [
+      372,
+      267,
+      496,
+      372
+    ],
+    "detected": true,
+    "country": "Myanmar",
+    "iou": 0.34868311882019043,
+    "end_to_end": false,
+    "margin": 0.17642491331333587,
+    "quality": 0.18225780217136195,
+    "proposal_oracle_iou": 0.789099395275116,
+    "boundary_completed": true,
+    "expected_countries": [
+      "Myanmar"
+    ],
+    "gt_boxes": [
+      [
+        334,
+        169,
+        512,
+        368
+      ]
+    ]
+  },
+  {
+    "file": "test/KH_M_043_jpg.rf.3826df1df99938c3f807a174afe7ab6c.jpg",
+    "bbox": [
+      160,
+      188,
+      322,
+      512
+    ],
+    "detected": true,
+    "country": "Malaysia",
+    "iou": 0.6057918071746826,
+    "end_to_end": false,
+    "margin": 1.3468810310680976,
+    "quality": 0.44994625488754536,
+    "proposal_oracle_iou": 0.7744913101196289,
+    "boundary_completed": false,
+    "expected_countries": [
+      "Cambodia"
+    ],
+    "gt_boxes": [
+      [
+        153,
+        147,
+        303,
+        444
+      ]
+    ]
+  },
+  {
+    "file": "test/TL_M_036_jpg.rf.0206b46c2731b0a3e75c273df1bf26b6.jpg",
+    "bbox": [
+      30,
+      227,
+      226,
+      512
+    ],
+    "detected": true,
+    "country": "Timor_Leste",
+    "iou": 0.42752376198768616,
+    "end_to_end": false,
+    "margin": 0.31227399456689275,
+    "quality": 0.3161730063674957,
+    "proposal_oracle_iou": 0.7630021572113037,
+    "boundary_completed": true,
+    "expected_countries": [
+      "Timor_Leste"
+    ],
+    "gt_boxes": [
+      [
+        0,
+        0,
+        192,
+        512
+      ]
+    ]
+  },
+  {
+    "file": "test/MM_M_026_jpg.rf.f8545e82d6d65d2a55f16814a55b3ab9.jpg",
+    "bbox": [
+      109,
+      70,
+      173,
+      317
+    ],
+    "detected": true,
+    "country": "Timor_Leste",
+    "iou": 0.3485460877418518,
+    "end_to_end": false,
+    "margin": 0.5173798218573752,
+    "quality": 0.3936675822489363,
+    "proposal_oracle_iou": 0.6881648898124695,
+    "boundary_completed": true,
+    "expected_countries": [
+      "Myanmar"
+    ],
+    "gt_boxes": [
+      [
+        109,
+        96,
+        247,
+        378
+      ]
+    ]
+  },
+  {
+    "file": "test/LA_M_046_jpg.rf.e7355f0cc5816b9255b753a6e902f6cc.jpg",
+    "bbox": [
+      205,
+      142,
+      413,
+      375
+    ],
+    "detected": true,
+    "country": "Malaysia",
+    "iou": 0.9383054375648499,
+    "end_to_end": false,
+    "margin": 0.8418397184703258,
+    "quality": 0.43529035913537883,
+    "proposal_oracle_iou": 0.9231799244880676,
+    "boundary_completed": true,
+    "expected_countries": [
+      "Laos"
+    ],
+    "gt_boxes": [
+      [
+        209,
+        138,
+        409,
+        377
+      ]
+    ]
+  },
+  {
+    "file": "test/MM_M_009_jpg.rf.2949fd7e42cbed98ef7aa38c7f2ed6ce.jpg",
+    "bbox": [
+      224,
+      0,
+      338,
+      229
+    ],
+    "detected": true,
+    "country": "Myanmar",
+    "iou": 0.40749844908714294,
+    "end_to_end": false,
+    "margin": 0.060025471205340186,
+    "quality": 0.27232146733695606,
+    "proposal_oracle_iou": 0.7960554361343384,
+    "boundary_completed": false,
+    "expected_countries": [
+      "Myanmar"
+    ],
+    "gt_boxes": [
+      [
+        135,
+        8,
+        364,
+        274
+      ]
+    ]
+  },
+  {
+    "file": "test/16662_png_jpg.rf.d68399f76365d4db59e03fa9526bc4af.jpg",
+    "bbox": [
+      26,
+      236,
+      53,
+      292
+    ],
+    "detected": true,
+    "country": "Indonesia",
+    "iou": 0.010000594891607761,
+    "end_to_end": false,
+    "margin": 0.5117367660260557,
+    "quality": 0.7809791757283857,
+    "proposal_oracle_iou": 0.6097496747970581,
+    "boundary_completed": false,
+    "expected_countries": [
+      "Indonesia"
+    ],
+    "gt_boxes": [
+      [
+        24,
+        79,
+        495,
+        400
+      ]
+    ]
+  },
+  {
+    "file": "test/10379_png_jpg.rf.bbd475b9b7bfcf62af9677f6ab2be508.jpg",
+    "bbox": [
+      0,
+      0,
+      512,
+      512
+    ],
+    "detected": true,
+    "country": "Malaysia",
+    "iou": 0.32093048095703125,
+    "end_to_end": false,
+    "margin": 0.12131091926079951,
+    "quality": 0.44380101498027175,
+    "proposal_oracle_iou": 0.7675254344940186,
+    "boundary_completed": true,
+    "expected_countries": [
+      "Malaysia"
+    ],
+    "gt_boxes": [
+      [
+        101,
+        130,
+        459,
+        365
+      ]
+    ]
+  },
+  {
+    "file": "test/BN_S_016_jpg.rf.f12ca7466952aa923483bc8846ae81ef.jpg",
+    "bbox": [
+      194,
+      230,
+      400,
+      347
+    ],
+    "detected": true,
+    "country": "Malaysia",
+    "iou": 0.6454571485519409,
+    "end_to_end": false,
+    "margin": 0.8607838810535826,
+    "quality": 0.3908405379203716,
+    "proposal_oracle_iou": 0.6891591548919678,
+    "boundary_completed": true,
+    "expected_countries": [
+      "Brunei"
+    ],
+    "gt_boxes": [
+      [
+        194,
+        210,
+        379,
+        327
+      ]
+    ]
+  },
+  {
+    "file": "test/TH_S_007_jpg.rf.9d91df4998f8730936b565e1691ba73f.jpg",
+    "bbox": [
+      256,
+      151,
+      297,
+      181
+    ],
+    "detected": true,
+    "country": "Malaysia",
+    "iou": 0.6292287111282349,
+    "end_to_end": false,
+    "margin": 0.16357950402711946,
+    "quality": 0.2916027008547798,
+    "proposal_oracle_iou": 0.6292287111282349,
+    "boundary_completed": false,
+    "expected_countries": [
+      "Thailand"
+    ],
+    "gt_boxes": [
+      [
+        260,
+        147,
+        291,
+        185
+      ]
+    ]
+  },
+  {
+    "file": "test/VN_S_017_jpg.rf.760d896c623e87b5d0ff9bcca9b25943.jpg",
+    "bbox": [
+      243,
+      54,
+      353,
+      187
+    ],
+    "detected": true,
+    "country": "Timor_Leste",
+    "iou": 0.7922077775001526,
+    "end_to_end": false,
+    "margin": 1.1964795337504601,
+    "quality": 0.34414717681833545,
+    "proposal_oracle_iou": 0.9368066191673279,
+    "boundary_completed": true,
+    "expected_countries": [
+      "Vietnam"
+    ],
+    "gt_boxes": [
+      [
+        252,
+        59,
+        347,
+        181
+      ]
+    ]
+  },
+  {
+    "file": "test/BN_M_039_jpg.rf.78b24da6a988050da0c93ae5ad88c2f3.jpg",
+    "bbox": [
+      98,
+      1,
+      238,
+      486
+    ],
+    "detected": true,
+    "country": "Thailand",
+    "iou": 0.34470292925834656,
+    "end_to_end": false,
+    "margin": 0.475898520401967,
+    "quality": 0.6546782462586378,
+    "proposal_oracle_iou": 0.8654620051383972,
+    "boundary_completed": false,
+    "expected_countries": [
+      "Brunei"
+    ],
+    "gt_boxes": [
+      [
+        136,
+        11,
+        376,
+        441
+      ]
+    ]
+  },
+  {
+    "file": "test/KH_S_012_jpg.rf.5bedfdf4d727307355bcbdca7dce3a6b.jpg",
+    "bbox": [
+      108,
+      123,
+      311,
+      242
+    ],
+    "detected": true,
+    "country": "Laos",
+    "iou": 0.691754937171936,
+    "end_to_end": false,
+    "margin": 1.2207861854610915,
+    "quality": 0.5965587780469609,
+    "proposal_oracle_iou": 0.7541947364807129,
+    "boundary_completed": true,
+    "expected_countries": [
+      "Cambodia"
+    ],
+    "gt_boxes": [
+      [
+        124,
+        109,
+        307,
+        224
+      ]
+    ]
+  },
+  {
+    "file": "test/VN_S_042_jpg.rf.ab275e48e20b7ce23014d2697412e984.jpg",
+    "bbox": [
+      331,
+      127,
+      442,
+      271
+    ],
+    "detected": true,
+    "country": "Timor_Leste",
+    "iou": 0.6647897958755493,
+    "end_to_end": false,
+    "margin": 0.7207721700892828,
+    "quality": 0.2648726445355336,
+    "proposal_oracle_iou": 0.8020833134651184,
+    "boundary_completed": true,
+    "expected_countries": [
+      "Vietnam"
+    ],
+    "gt_boxes": [
+      [
+        355,
+        129,
+        432,
+        267
+      ]
+    ]
+  },
+  {
+    "file": "test/LA_S_016_jpg.rf.b9f4cc4d1d887ac715f4c82a627c754f.jpg",
+    "bbox": [
+      33,
+      95,
+      127,
+      175
+    ],
+    "detected": true,
+    "country": "Vietnam",
+    "iou": 0.7105064392089844,
+    "end_to_end": false,
+    "margin": 1.232872156406072,
+    "quality": 0.545734530950245,
+    "proposal_oracle_iou": 0.7312319278717041,
+    "boundary_completed": true,
+    "expected_countries": [
+      "Laos"
+    ],
+    "gt_boxes": [
+      [
+        33,
+        73,
+        131,
+        181
+      ]
+    ]
+  },
+  {
+    "file": "test/KH_M_050_jpg.rf.a465d3ca85718f882760e9189ffb6da3.jpg",
+    "bbox": [
+      336,
+      48,
+      487,
+      475
+    ],
+    "detected": true,
+    "country": "Laos",
+    "iou": 0.7527549266815186,
+    "end_to_end": false,
+    "margin": 1.4197527221099482,
+    "quality": 0.721338216247371,
+    "proposal_oracle_iou": 0.9077023267745972,
+    "boundary_completed": true,
+    "expected_countries": [
+      "Cambodia"
+    ],
+    "gt_boxes": [
+      [
+        298,
+        62,
+        488,
+        461
+      ]
+    ]
+  },
+  {
+    "file": "test/VN_L_034_jpg.rf.756288564e5ced06b47218c45bb0895d.jpg",
+    "bbox": [
+      107,
+      92,
+      329,
+      357
+    ],
+    "detected": true,
+    "country": "Indonesia",
+    "iou": 0.32770219445228577,
+    "end_to_end": false,
+    "margin": 0.6017794301364606,
+    "quality": 0.5668987523867014,
+    "proposal_oracle_iou": 0.9809516668319702,
+    "boundary_completed": true,
+    "expected_countries": [
+      "Vietnam"
+    ],
+    "gt_boxes": [
+      [
+        0,
+        2,
+        284,
+        464
+      ]
+    ]
+  },
+  {
+    "file": "test/LA_M_033_jpg.rf.f24d6e0ebba81babd7c1b8ad48d7d46f.jpg",
+    "bbox": [
+      149,
+      0,
+      375,
+      239
+    ],
+    "detected": true,
+    "country": "Thailand",
+    "iou": 0.9568630456924438,
+    "end_to_end": false,
+    "margin": 1.471792358446289,
+    "quality": 0.6092835078598992,
+    "proposal_oracle_iou": 0.9389448165893555,
+    "boundary_completed": true,
+    "expected_countries": [
+      "Laos"
+    ],
+    "gt_boxes": [
+      [
+        154,
+        0,
+        373,
+        236
+      ]
+    ]
+  },
+  {
+    "file": "test/KH_M_001_jpg.rf.da98cb07126806314564b9a72bfbf079.jpg",
+    "bbox": [
+      0,
+      0,
+      512,
+      512
+    ],
+    "detected": true,
+    "country": "Cambodia",
+    "iou": 0.4053497314453125,
+    "end_to_end": false,
+    "margin": 0.003831102496211436,
+    "quality": 0.18943230849452183,
+    "proposal_oracle_iou": 0.8954452276229858,
+    "boundary_completed": true,
+    "expected_countries": [
+      "Cambodia"
+    ],
+    "gt_boxes": [
+      [
+        119,
+        101,
+        427,
+        446
+      ]
+    ]
+  },
+  {
+    "file": "test/SG_M_002_jpg.rf.f870b14177ba0ceceb133484a84281c3.jpg",
+    "bbox": [
+      112,
+      76,
+      226,
+      305
+    ],
+    "detected": true,
+    "country": "Timor_Leste",
+    "iou": 0.30217093229293823,
+    "end_to_end": false,
+    "margin": 0.6563921468565438,
+    "quality": 0.5707896992774637,
+    "proposal_oracle_iou": 0.5837287902832031,
+    "boundary_completed": false,
+    "expected_countries": [
+      "Singapore"
+    ],
+    "gt_boxes": [
+      [
+        121,
+        202,
+        246,
+        366
+      ]
+    ]
+  }
+]

@@ -1,0 +1,167 @@
+[
+  {
+    "file": "flag_images/Brunei.webp",
+    "detected": true,
+    "country": "Brunei",
+    "bbox": [
+      0,
+      0,
+      3840,
+      1920
+    ]
+  },
+  {
+    "file": "flag_images/Cambodia.webp",
+    "detected": true,
+    "country": "Cambodia",
+    "bbox": [
+      0,
+      0,
+      3840,
+      2458
+    ]
+  },
+  {
+    "file": "flag_images/Indonesia.webp",
+    "detected": true,
+    "country": "Indonesia",
+    "bbox": [
+      619,
+      310,
+      1085,
+      544
+    ]
+  },
+  {
+    "file": "flag_images/Laos.webp",
+    "detected": true,
+    "country": "Laos",
+    "bbox": [
+      0,
+      0,
+      3840,
+      2560
+    ]
+  },
+  {
+    "file": "flag_images/Malaysia.webp",
+    "detected": true,
+    "country": "Malaysia",
+    "bbox": [
+      0,
+      0,
+      1280,
+      640
+    ]
+  },
+  {
+    "file": "flag_images/Myanmar.webp",
+    "detected": true,
+    "country": "Myanmar",
+    "bbox": [
+      0,
+      0,
+      3840,
+      2560
+    ]
+  },
+  {
+    "file": "flag_images/Philippines.webp",
+    "detected": true,
+    "country": "Philippines",
+    "bbox": [
+      0,
+      0,
+      1280,
+      640
+    ]
+  },
+  {
+    "file": "flag_images/Singapore.webp",
+    "detected": true,
+    "country": "Singapore",
+    "bbox": [
+      0,
+      0,
+      3840,
+      2560
+    ]
+  },
+  {
+    "file": "flag_images/Thailand.webp",
+    "detected": true,
+    "country": "Thailand",
+    "bbox": [
+      0,
+      0,
+      930,
+      620
+    ]
+  },
+  {
+    "file": "flag_images/Timor_Leste.webp",
+    "detected": true,
+    "country": "Timor_Leste",
+    "bbox": [
+      0,
+      0,
+      1280,
+      640
+    ]
+  },
+  {
+    "file": "flag_images/Vietnam.webp",
+    "detected": true,
+    "country": "Vietnam",
+    "bbox": [
+      0,
+      0,
+      1280,
+      854
+    ]
+  },
+  {
+    "file": "tests/fixtures/myanmar_vertical_scene.png",
+    "detected": true,
+    "country": "Myanmar",
+    "bbox": [
+      568,
+      136,
+      1141,
+      1280
+    ]
+  },
+  {
+    "file": "tests/fixtures/thailand_waving_sky.png",
+    "detected": true,
+    "country": "Thailand",
+    "bbox": [
+      149,
+      219,
+      522,
+      522
+    ]
+  },
+  {
+    "file": "tests/fixtures/vietnam_backlit.png",
+    "detected": true,
+    "country": "Vietnam",
+    "bbox": [
+      232,
+      85,
+      407,
+      225
+    ]
+  },
+  {
+    "file": "tests/fixtures/vietnam_waving_sky.png",
+    "detected": true,
+    "country": "Vietnam",
+    "bbox": [
+      13,
+      0,
+      543,
+      351
+    ]
+  }
+]

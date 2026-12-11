@@ -1,0 +1,23 @@
+# Python / notebook temporary files
+__pycache__/
+*.py[cod]
+.ipynb_checkpoints/
+*.tmp
+*.log
+*_exit_code.txt
+.venv/
+venv/
+.env
+.env.*
+
+# Dataset, feature caches and trained weights are kept locally.
+cache/
+training_assets/
+*.npy
+*.npz
+*.joblib
+*.pth
+*.pt
+*.zip
+!archive/training_sources.zip
+archive/previous_project/

@@ -1,0 +1,43 @@
+{
+  "candidates": [
+    {
+      "rank": "foreground",
+      "coarse_weight": 0.5,
+      "images": 200,
+      "mean_iou": 0.6970672606676817,
+      "recall_iou50": 0.81,
+      "recall_iou75": 0.5,
+      "end_to_end_accuracy": 0.725,
+      "proposal_recall_iou50": 0.99,
+      "regression_passed": true,
+      "regression_correct": 20,
+      "regression_total": 20
+    },
+    {
+      "rank": "foreground",
+      "coarse_weight": 0.6,
+      "images": 200,
+      "mean_iou": 0.692755526015535,
+      "recall_iou50": 0.795,
+      "recall_iou75": 0.505,
+      "end_to_end_accuracy": 0.72,
+      "proposal_recall_iou50": 0.99,
+      "regression_passed": true,
+      "regression_correct": 20,
+      "regression_total": 20
+    }
+  ],
+  "selected": {
+    "rank": "foreground",
+    "coarse_weight": 0.5,
+    "images": 200,
+    "mean_iou": 0.6970672606676817,
+    "recall_iou50": 0.81,
+    "recall_iou75": 0.5,
+    "end_to_end_accuracy": 0.725,
+    "proposal_recall_iou50": 0.99,
+    "regression_passed": true,
+    "regression_correct": 20,
+    "regression_total": 20
+  }
+}

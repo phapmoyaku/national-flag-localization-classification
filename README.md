@@ -10,3 +10,12 @@
 4. Xem [hướng dẫn demo](docs/demo/README.md) và [quy trình đánh giá](docs/evaluation/README.md).
 
 Đây là bộ khung phát triển. Các module Python đánh dấu vị trí triển khai. Dữ liệu, mô hình đã huấn luyện và kết quả thực nghiệm sẽ được bổ sung trong quá trình thực hiện.
+
+## HOG + HSV + SVM
+
+- [Notebook](app/hog_hsv_svm/flag_recognition.ipynb)
+- [Setup and project overview](app/README.md)
+- [Code explanation](app/GIAI_THICH_CODE_HOG_HSV_SVM.md)
+- [Presentation guide](app/HUONG_DAN_BAO_CAO_HOG_HSV_SVM.md)
+
+The current HOG + HSV + SVM implementation is in `app/`. The notebook includes saved outputs and figures. Model weights, datasets and feature caches must be supplied separately to run it again.
