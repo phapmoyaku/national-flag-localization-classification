@@ -1,4 +1,0 @@
-method,classification_accuracy,mean_iou,correct_class_and_iou_at_least_0_5
-hog_hsv_svm,,,
-mobilenetv2,,,
-resnet18,,,
