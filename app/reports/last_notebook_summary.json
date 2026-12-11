@@ -1,7 +1,0 @@
-{
-  "training": "D:\\CS231\\app\\reports\\training\\provenance.json",
-  "country_selection": "D:\\CS231\\app\\reports\\training\\selection.json",
-  "localizer_validation": "D:\\CS231\\app\\reports\\localization\\validation_results.json",
-  "country_benchmark": "D:\\CS231\\app\\reports\\training\\test_results.json",
-  "figures": "D:\\CS231\\app\\reports\\figures"
-}
