@@ -1,7 +1,7 @@
 # Nhận diện và Định vị Quốc kỳ ASEAN (CS231)
 
 Đồ án môn học **CS231 — Nhập môn Thị giác Máy tính** (Trường ĐH Công nghệ Thông tin, ĐHQG-HCM).  
-Sinh viên thực hiện: **Lương Cao Pháp** (`24521288`), **Ông Trí Nguyên** (`24521201`) — GVHD: **Mai Tiến Dũng**.
+Sinh viên thực hiện: **Lương Cao Pháp** (`24521288`), **Ông Trí Nguyên** (`24521201`) — GVBM: **Mai Tiến Dũng**.
 
 ## Cấu trúc thư mục
 
