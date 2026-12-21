@@ -1,7 +1,19 @@
-.venv/
+# Python / Jupyter temporary files
 __pycache__/
 *.py[cod]
-checkpoints/*.pth
-checkpoints/*.joblib
-data/images/*
-!data/images/.gitkeep
+.ipynb_checkpoints/
+*.tmp
+*.log
+*_exit_code.txt
+.venv/
+venv/
+.env
+.env.*
+
+# Large trained model weights and datasets (kept locally to run web_demo)
+*.joblib
+*.pth
+*.pt
+*.npy
+*.npz
+*.zip
