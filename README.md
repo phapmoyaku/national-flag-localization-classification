@@ -7,18 +7,20 @@ Sinh viên thực hiện: **Lương Cao Pháp** (`24521288`), **Ông Trí Nguyê
 
 ```text
 .
-├── hog_hsv_svm.ipynb                     # Notebook phương pháp HOG + HSV + SVM
-├── resnet18-national-flags-v2 (8).ipynb  # Notebook phương pháp ResNet-18 Multi-Task
-├── BAO_CAO_DO_AN.tex                     # Báo cáo đồ án (LaTeX, biên dịch trên Overleaf)
-├── CS231_Slide_National_Flags.pptx       # Slide thuyết trình đồ án
-├── web_demo/                             # Ứng dụng Web Demo Gradio
+├── notebooks/
+│   ├── hog_hsv_svm.ipynb                 # Notebook phương pháp HOG + HSV + SVM
+│   ├── resnet18-national-flags_v2.ipynb  # Notebook phương pháp ResNet-18 Multi-Task
+│   └── flag_recognition.ipynb            # Notebook phiên bản tham chiếu
+├── app/                                  # Ứng dụng Web Demo Gradio & mã nguồn HOG + HSV + SVM
 │   ├── app.py                            # File khởi động server Web Demo
-│   ├── requirements.txt                  # Thư viện cần thiết
+│   ├── demo.py                           # Script chạy demo cục bộ
 │   ├── flag_info.json                    # Thông tin 11 quốc kỳ ASEAN
 │   ├── flag_images/                      # Ảnh quốc kỳ chuẩn (.webp)
-│   └── models/                           # Trọng số model (giữ cục bộ, bỏ qua trên Git)
+│   ├── hog_hsv_svm/                      # Các module trích xuất đặc trưng, định vị & phân loại
+│   └── requirements.txt                  # Thư viện cần thiết cho ứng dụng
+├── docs/                                 # Tài liệu hướng dẫn cài đặt, dữ liệu, đánh giá và phương pháp
+├── requirements.txt
 ├── .gitignore
-├── .gitattributes
 └── README.md
 ```
 
@@ -27,7 +29,7 @@ Sinh viên thực hiện: **Lương Cao Pháp** (`24521288`), **Ông Trí Nguyê
 1. **HOG + HSV + SVM ([notebooks/hog_hsv_svm.ipynb](notebooks/hog_hsv_svm.ipynb)):**
    - **Định vị:** Sliding Window đa tỉ lệ (10 tỉ lệ diện tích x 6 tỉ lệ khung hình) kết hợp vùng màu HSV → SVM cờ/nền thô + ExtraTreesRegressor chấm điểm IoU (NMS top 96) → PCA + SVC xác minh và tinh chỉnh biên.
    - **Phân loại:** Cắt vùng cờ (`128 x 96 px`) → trích HOG đa tỉ lệ (`8x8`, `16x16`) + Histogram HSV 21 vùng → LinearSVC (`C = 0.05`, có nhánh xử lý ánh sáng/cờ dựng dọc).
-2. **ResNet-18 Multi-Task ([resnet18-national-flags-v2 (8).ipynb](resnet18-national-flags-v2%20(8).ipynb)):**
+2. **ResNet-18 Multi-Task ([notebooks/resnet18-national-flags_v2.ipynb](notebooks/resnet18-national-flags_v2.ipynb)):**
    - Backbone `ResNet-18` pretrained ImageNet (`224 x 224 px`) chia hai nhánh song song: phân loại 11 quốc gia (`CrossEntropyLoss`) và hồi quy khung bao (`SmoothL1Loss`, trọng số `5x`).
    - Cấu hình tốt nhất: `AdamW`, `LR_Head = 1e-3`, `LR_Backbone = 1e-4` (3 epoch warmup + 22 epoch fine-tune, đạt tốt nhất ở Epoch 22).
 
@@ -47,11 +49,11 @@ Bộ dữ liệu gồm 2.014 mẫu thuộc 11 quốc kỳ ASEAN (1.612 Train / 2
 ## Chạy Web Demo
 
 ```powershell
-python -m pip install -r web_demo/requirements.txt
-python web_demo/app.py
+python -m pip install -r app/requirements.txt
+python app/app.py
 ```
 
-Đặt 3 file trọng số (`flag_classifier.joblib`, `flag_localizer.joblib`, `resnet18_best.pth`) trong `web_demo/models/` rồi mở trình duyệt tại `http://127.0.0.1:7860`.
+Đặt 3 file trọng số (`flag_classifier.joblib`, `flag_localizer.joblib`, `resnet18_best.pth`) vào thư mục mô hình theo hướng dẫn trong [docs/setup/README.md](docs/setup/README.md) rồi mở trình duyệt tại `http://127.0.0.1:7860`.
 
 ## Nguồn tham khảo
 
